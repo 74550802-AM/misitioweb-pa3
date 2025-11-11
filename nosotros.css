@@ -84,6 +84,7 @@ nav a:hover {
     width: 350px;
     height: auto;
     border-radius: 5px;
+  box-shadow:0 0 20px #333;
 }
 
 /* imagen bajo texto */
@@ -98,6 +99,7 @@ nav a:hover {
 .bottom-images img {
     width: 260px;
     border-radius: 5px;
+  box-shadow:0 0 20px #333;
 }
 
 
@@ -110,4 +112,5 @@ footer p {
   margin-bottom: 10px;
   color: azure;
   background-color: #0044cc;
+
 }
