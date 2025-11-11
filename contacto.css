@@ -1,0 +1,153 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  font-family: sans-serif;
+}
+h1{
+  animation: mover-izquierda-derecha 2s 1;
+  animation-fill-mode: forwards;
+}
+@keyframes mover-izquierda-derecha {
+  from{
+    transform: translatex(-100px);
+  }
+  to{
+    transform: translate(0px);
+  }
+  
+}
+
+
+h1 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+h3{
+  color:white;
+  text-align: center;
+  
+}
+
+/* cabecera */
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-family: sans-serif;
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+nav a {
+  text-decoration: none;
+  font-weight: bold;
+  color: #0044cc;
+}
+
+nav a i {
+  margin-right: 5px;
+}
+
+nav a:hover {
+  color: #65ff86;
+}
+
+/* principal */
+.contact-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px;
+}
+
+/* columna izquierda */
+#mitabla{
+    border:1px solid blue;
+    margin:25px auto;
+    background-color: azure;
+    border-collapse: collapse;
+}
+th{
+    background-color: black;
+    color:white;
+    text-align: center;
+}
+td,th{
+  border:1px solid grey;
+    padding:5px
+
+}
+.info-box {
+    width: 40%;
+    background: #2759ff;
+    padding: 20px;
+    border-radius: 8px;
+    position: relative;
+    background: linear-gradient(to bottom, #245bff, #a2ff83);
+}
+
+.info-box table {
+    width: 100%;
+    margin-bottom: 20px;
+}
+p{
+  border:1px solid grey;
+  padding:5px
+}
+
+img{
+  width: 60%;
+  padding-top: 15px;
+
+}
+
+/* columna derecha */
+.form-box {
+    width: 35%;
+    background: #9bff76;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.form-box input,
+.form-box textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #0d9eff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/*mapa*/
+.map-box {
+    width: 80%;
+    margin: 30px auto;
+    text-align: center;
+}
+
+
+footer {
+  margin-top: 40px;
+  text-align: center;
+}
+
+footer p {
+  margin-bottom: 10px;
+}

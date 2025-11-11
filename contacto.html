@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONTACTO</title>
+    <link rel="stylesheet" href="contacto.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" /> 
+
+    <script>
+const URL_SHEET = "https://script.google.com/a/macros/mail.isil.pe/s/AKfycbyTonWDXFXnUCaJ184OTCWPkUqUna5gp-WZb-b_9qKbqWz1IXIqRCTyVfhmuYemkhhz/exec";
+
+document.getElementById("formulario").addEventListener("submit", e => {
+    e.preventDefault();
+
+    const data = {
+        nombre: document.getElementById("nombre").value,
+        correo: document.getElementById("correo").value,
+        telefono: document.getElementById("telefono").value,
+        ruc: document.getElementById("ruc").value,
+        mensaje: document.getElementById("mensaje").value,
+    };
+
+    fetch(URL_SHEET, {
+        method: "POST",
+        mode: "no-cors",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify(data)
+    })
+    .then(() => {
+        alert("Mensaje enviado correctamente");
+        document.getElementById("formulario").reset();
+    })
+    .catch(err => alert("Error al enviar: " + err));
+});
+</script>
+
+</head>
+<body>
+    <header>
+     <h1><EM>SUBARU</EM></h1>
+      <nav>
+       <a href="index.html"><i class="fas fa-home"></i> INICIO</a>
+       <a href="blog.html"><i class="fa-solid fa-car"></i> BLOG</a>
+       <a href="galeria.html"><i class="fas fa-image"></i> GALERÍA</a>
+       <a href="video.html"><i class="fas fa-video"></i> VIDEOS</a>
+       <a href="nosotros.html"><i class="fa-solid fa-circle-user"></i>NOSOTROS</a>
+       <a href="contacto.html"><i class="fa-solid fa-address-card"></i>CONTACTO</a>
+      </nav>
+  </header>
+
+  <section class="contact-container">
+
+    
+    <div class="info-box">
+        <h3>Información de Contacto</h3>
+        
+
+        <table>
+            <tr>
+                <td><b>Dirección:</b></td><td>Jr.Carabaya 552-Lima Perú<br>Jr. Camaná 758 - Lima Perú</td>
+            </tr>
+            <tr>
+                <td><b>Teléfonos:</b></td><td>997 577 470 / 980 978 484</td>
+            </tr>
+            <tr>
+                <td><b>Email:</b></td><td>subaru@mail.com.pe</td>
+            </tr>
+        </table>
+
+        <h3>Horario de Atención Presencial</h3>
+        <div class="Horario">
+            
+            
+            <p><b>Area de Ventas</b><br>De Lunes a Viernes de 9am a 6pm</p>
+        </div>
+
+        <div class="image-frame">
+            <img src="imagenes/nosotros2.jpg" alt="">
+        </div>
+    </div>
+
+    
+    <div class="form-box">
+        <h2>Déjanos tu comentario</h2>
+
+        <form>
+            <label>Nombre y Apellido*</label>
+            <input type="text" id="nombre" required>
+
+            <label>Correo electrónico*</label>
+            <input type="email" id="correo" required>
+
+            <label>Teléfono*</label>
+            <input type="text" id="telefono" required>
+
+            <label>RUC - Empresa (Opcional)</label>
+            <input type="text" id="ruc">
+
+            <label>Mensaje*</label>
+            <textarea id="mensaje" required></textarea>
+
+            <button type="submit">ENVIAR</button>
+        </form>
+    </div>
+
+</section>
+<div class="map-box">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3901.5669063381397!2d-76.95062432618312!3d-12.073291642392606!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c6e435a93c41%3A0xcdaaa71f277efd64!2sInstituto%20San%20Ignacio%20de%20Loyola%20(ISIL)!5e0!3m2!1ses-419!2spe!4v1762810900757!5m2!1ses-419!2spe" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
+
+
+<footer>
+      <p>Síguenos en nuestras redes sociales:</p>
+      <div class="social-icons">
+        <a href="https://x.com/subaru_usa?s=21"><i class="fab fa-x-twitter"></i></a>
+        <a href="https://www.facebook.com/share/19KmDy628T/?mibextid=wwXIfr"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/impreza_legend?igsh=a2U3Mnl3ajdsNnNi"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.tiktok.com/@garagesubaru?_t=ZS-90gThSBHSeC&_r=1"><i class="fab fa-tiktok"></i></a>
+      </div>
+</footer>
+
+    
+</body>
+</html>
